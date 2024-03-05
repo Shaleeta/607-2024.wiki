@@ -1,0 +1,1 @@
+Welcome to PUB607! This is your place to document your progress for this class. Write your content in Markdown (select that from the edit mode options) and avoid the use of the formatting buttons above. 
